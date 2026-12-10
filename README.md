@@ -57,6 +57,6 @@ Also worked with Python and Django REST Framework.
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaolubawaski/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:oi@joaolubawaski.com.br)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2c2c54?style=flat-square&logo=vercel&logoColor=white)](https://joaolubawaski.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2c2c54?style=flat-square&logo=vercel&logoColor=white)](https://joaolubawaski.com.br/)
 [![WhatsApp](https://img.shields.io/badge/(19)_99033--3976-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/5519990333976)
  
