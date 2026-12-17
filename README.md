@@ -1,11 +1,11 @@
-<!-- Gerado automaticamente por src/ProfileGen. Edite profile.json, não este arquivo. -->
+<!-- Generated automatically by src/ProfileGen. Edit profile.json, not this file. -->
 <div align="center">
 
 <img src="./profile/en/header.svg?v=20261217" alt="joão lubawaski. — SOFTWARE DEVELOPER" width="100%" />
 
 <a href="./README.pt-BR.md"><img src="./profile/en/btn-lang.svg?v=20261217" alt="LER EM PORTUGUÊS" height="40" /></a>
 
-<img src="./profile/en/about.svg?v=20261217" alt="Software developer focused on .NET and back-end. At the Wernher von Braun Center for Advanced Research, I work on asset management and RFID tracking platforms, with Kafka, SignalR, PostgreSQL, MongoDB, Docker and integrations with external systems. I hold a degree in Systems Analysis and Development and I'm going deeper into .NET, heading towards DevSecOps. Outside of code, I write: some of my texts are on my website." width="100%" />
+<img src="./profile/en/about.svg?v=20261217" alt="Software developer focused on .NET and back-end. At the Wernher von Braun Center for Advanced Research, I work on asset management and RFID tracking platforms, with Kafka, SignalR, PostgreSQL, MongoDB, Docker and integrations with external systems. I hold a degree in Systems Analysis and Development and I'm going deeper into .NET. Outside of code, I write: some of my texts are on my website." width="100%" />
 
 <img src="./profile/en/title-projects.svg?v=20261217" alt="PROJECTS" width="100%" />
 
@@ -31,4 +31,4 @@
 
 </div>
 
-<!-- 2026-12-17 19:50 (America/Sao_Paulo) -->
+<!-- 2026-12-17 20:19 (America/Sao_Paulo) -->
