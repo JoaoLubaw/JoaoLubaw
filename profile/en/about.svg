@@ -17,8 +17,8 @@
 <text x="48" y="108" font-family="jlmulish, Mulish, 'Segoe UI', Arial, sans-serif" font-weight="400" font-size="16" fill="#F8EDE1" >Software developer focused on .NET and back-end. At the Wernher von Braun Center for</text>
 <text x="48" y="134" font-family="jlmulish, Mulish, 'Segoe UI', Arial, sans-serif" font-weight="400" font-size="16" fill="#F8EDE1" >Advanced Research, I work on asset management and RFID tracking platforms, with Kafka,</text>
 <text x="48" y="160" font-family="jlmulish, Mulish, 'Segoe UI', Arial, sans-serif" font-weight="400" font-size="16" fill="#F8EDE1" >SignalR, PostgreSQL, MongoDB, Docker and integrations with external systems.</text>
-<text x="48" y="198" font-family="jlmulish, Mulish, 'Segoe UI', Arial, sans-serif" font-weight="400" font-size="16" fill="#F8EDE1" >I hold a degree in Systems Analysis and Development and I&apos;m going deeper into .NET, heading</text>
-<text x="48" y="224" font-family="jlmulish, Mulish, 'Segoe UI', Arial, sans-serif" font-weight="400" font-size="16" fill="#F8EDE1" >towards DevSecOps. Outside of code, I write: some of my texts are on my website.</text>
+<text x="48" y="198" font-family="jlmulish, Mulish, 'Segoe UI', Arial, sans-serif" font-weight="400" font-size="16" fill="#F8EDE1" >I hold a degree in Systems Analysis and Development and I&apos;m going deeper into .NET. Outside</text>
+<text x="48" y="224" font-family="jlmulish, Mulish, 'Segoe UI', Arial, sans-serif" font-weight="400" font-size="16" fill="#F8EDE1" >of code, I write: some of my texts are on my website.</text>
 <text x="48" y="276" font-family="jlcaveat, Caveat, 'Segoe Print', cursive" font-weight="700" font-size="26" fill="#F2B79E" >my pillars</text>
 <path d="M142.19,268 Q160.19,264 178.19,280 M169.42,277.98 L178.19,280 L175.15,271.53" stroke="#F2B79E" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="48" y="294" width="364" height="118" rx="18" fill="#2A1C19"/>
