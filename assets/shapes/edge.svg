@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 46" preserveAspectRatio="none">
+  <filter id="rough" x="-2%" y="-60%" width="104%" height="220%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.04 0.18" numOctaves="3" seed="3"/>
+    <feDisplacementMap in="SourceGraphic" scale="14"/>
+  </filter>
+  <path filter="url(#rough)" d="M-20 46 V26 C90 12 170 30 280 20 S470 6 590 22 S790 34 900 18 S1080 8 1220 24 V46 Z"/>
+</svg>

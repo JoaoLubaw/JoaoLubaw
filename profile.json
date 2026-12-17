@@ -1,0 +1,156 @@
+// Tudo que aparece no perfil sai daqui. Edite, faça commit, e a Action regenera os SVGs e os READMEs.
+// Texto bilíngue: { "en": "...", "pt": "..." }. Se for igual nos dois idiomas, pode usar só "texto".
+// (Comentários com // são permitidos neste arquivo.)
+{
+    "login": "JoaoLubaw",
+    "name": "joão lubawaski.",
+    "monogram": "jl.",
+    "greeting": { "en": "HI, I'M", "pt": "PRAZER," },
+    "role": { "en": "SOFTWARE DEVELOPER", "pt": "DESENVOLVEDOR DE SOFTWARE" },
+    "subtitle": {
+        "en": ".NET  ·  back-end  ·  Campinas, Brazil",
+        "pt": ".NET  ·  back-end  ·  Campinas, SP"
+    },
+    "tagline": {
+        "en": "those who adapt, solve.",
+        "pt": "quem se adapta, resolve."
+    },
+    "timeZone": "America/Sao_Paulo",
+
+    "about": [
+        {
+            "en": "Software developer focused on .NET and back-end. At the Wernher von Braun Center for Advanced Research, I work on asset management and RFID tracking platforms, with Kafka, SignalR, PostgreSQL, MongoDB, Docker and integrations with external systems.",
+            "pt": "Desenvolvedor de software focado em .NET e back-end. No Centro de Pesquisas Avançadas Wernher von Braun, trabalho em plataformas de gestão de ativos e rastreamento por RFID, com Kafka, SignalR, PostgreSQL, MongoDB, Docker e integrações com sistemas externos."
+        },
+        {
+            "en": "I hold a degree in Systems Analysis and Development and I'm going deeper into .NET. Outside of code, I write: some of my texts are on my website.",
+            "pt": "Formado em Análise e Desenvolvimento de Sistemas, hoje estou me aprofundando em .NET. Fora do código, eu escrevo: alguns textos estão no meu site."
+        }
+    ],
+
+    // Adicione quantos pilares quiser (2 a 4 ficam bem).
+    "pillars": [
+        {
+            "title": { "en": "Adaptability", "pt": "Adaptação" },
+            "text": {
+                "en": "I learn the stack the problem needs, instead of forcing the problem into the stack I already know.",
+                "pt": "Aprendo a stack que o problema pede, em vez de forçar o problema na stack que eu já sei."
+            }
+        },
+        {
+            "title": { "en": "Persistence", "pt": "Persistência" },
+            "text": {
+                "en": "A hard problem is no reason to stop. It's a reason to understand it better.",
+                "pt": "Problema difícil não é motivo para parar. É motivo para entender melhor."
+            }
+        }
+    ],
+
+    // "repo" (dono/nome) liga o card ao GitHub: mostra "atualizado há X dias" e estrelas, e vira o link.
+    "projects": [
+        {
+            "name": ".Ei",
+            "repo": "JoaoLubaw/.ei",
+            "note": {
+                "en": "loyalty points app",
+                "pt": "app de pontos de fidelidade"
+            },
+            "description": {
+                "en": "Mobile app to keep track of loyalty program points, with its own API.",
+                "pt": "App mobile para acompanhar pontos de programas de fidelidade, com API própria."
+            },
+            "tags": [".NET MAUI", ".NET", "C#"]
+        },
+        {
+            "name": { "en": "Deals bot", "pt": "Bot de ofertas" },
+            "repo": null, // TODO: coloque "JoaoLubaw/<nome-do-repo>"
+            "note": {
+                "en": "deal alerts on Telegram",
+                "pt": "alertas de promoção no Telegram"
+            },
+            "description": {
+                "en": "Multi-user bot that watches for deals and sends alerts on Telegram, running 24/7 on a VM.",
+                "pt": "Bot multiusuário que monitora ofertas e avisa no Telegram, rodando 24h numa VM."
+            },
+            "tags": [".NET", "C#", "Telegram"],
+            "status": { "en": "live", "pt": "no ar" }
+        },
+        {
+            "name": { "en": "Portfolio", "pt": "Portfólio" },
+            "repo": null, // TODO: repo da v3 do portfólio
+            "url": "https://joaolubawaski.com.br",
+            "note": "joaolubawaski.com.br",
+            "description": {
+                "en": "My personal website, in English and Portuguese, with projects, experience and writing.",
+                "pt": "Meu site pessoal, em português e inglês, com projetos, experiência e escritos."
+            },
+            "tags": [
+                { "en": "static site", "pt": "site estático" },
+                "Vercel",
+                "PT/EN"
+            ]
+        },
+        {
+            "name": { "en": "This profile", "pt": "Este perfil" },
+            "repo": "JoaoLubaw/JoaoLubaw",
+            "note": {
+                "en": "a README that updates itself",
+                "pt": "README que se atualiza sozinho"
+            },
+            "description": {
+                "en": "A C# generator that pulls my data from GitHub's GraphQL API and draws these cards every day.",
+                "pt": "Gerador em C# que busca meus dados na API GraphQL do GitHub e desenha estes cards todo dia."
+            },
+            "tags": [".NET 8", "GraphQL", "GitHub Actions"]
+        }
+    ],
+
+    "stack": [
+        { "label": "back-end", "items": [".NET", "C#", "ASP.NET Core"] },
+        { "label": "mobile", "items": [".NET MAUI"] },
+        {
+            "label": { "en": "real-time", "pt": "tempo real" },
+            "items": ["Kafka", "SignalR"]
+        },
+        {
+            "label": { "en": "data", "pt": "dados" },
+            "items": ["PostgreSQL", "MongoDB"]
+        },
+        { "label": "infra", "items": ["Docker", "GitHub Actions"] },
+        {
+            "label": { "en": "learning", "pt": "estudando" },
+            "items": [
+                "DevSecOps",
+                { "en": "Cybersecurity", "pt": "Cibersegurança" }
+            ]
+        }
+    ],
+
+    "ignoreLanguages": [],
+
+    "contact": {
+        "title": { "en": "Let's talk?", "pt": "Vamos conversar?" },
+        "text": {
+            "en": "Open to .NET and back-end opportunities, and to good conversations about technology.",
+            "pt": "Aberto a oportunidades em .NET e back-end, e a boas conversas sobre tecnologia."
+        },
+        "buttons": [
+            {
+                "id": "site",
+                "label": { "en": "Portfolio", "pt": "Portfólio" },
+                "url": "https://joaolubawaski.com.br"
+            },
+            {
+                "id": "linkedin",
+                "label": "LinkedIn",
+                "url": "https://www.linkedin.com/in/joaolubawaski"
+            },
+            {
+                "id": "email",
+                "label": "oi@joaolubawaski.com.br",
+                "url": "mailto:oi@joaolubawaski.com.br"
+            }
+        ]
+    }
+}
+
