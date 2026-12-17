@@ -77,7 +77,9 @@ static class Readme
         string dir = $"./profile/{lang.Code()}";
         string Img(string file, string alt, string width = "100%") =>
             $"<img src=\"{dir}/{file}?v={v}\" alt=\"{alt.Replace("\"", "'")}\" width=\"{width}\" />";
-        string other = lang == Lang.En ? "README.pt-BR.md" : "README.md";
+        // The profile page only renders README.md. From the English page, open the Portuguese file;
+        // from the Portuguese file, go back to the profile page itself (not README.md inside the repo).
+        string other = lang == Lang.En ? "./README.pt-BR.md" : $"https://github.com/{cfg.Login}";
 
         StringBuilder sb = new StringBuilder();
         sb.AppendLine("<!-- Generated automatically by src/ProfileGen. Edit profile.json, not this file. -->");
@@ -85,7 +87,7 @@ static class Readme
         sb.AppendLine();
         sb.AppendLine(Img("header.svg", $"{cfg.Name} — {cfg.Role[lang]}"));
         sb.AppendLine();
-        sb.AppendLine($"<a href=\"./{other}\"><img src=\"{dir}/btn-lang.svg?v={v}\" alt=\"{lang.T("switch")}\" height=\"40\" /></a>");
+        sb.AppendLine($"<a href=\"{other}\"><img src=\"{dir}/btn-lang.svg?v={v}\" alt=\"{lang.T("switch")}\" height=\"40\" /></a>");
         sb.AppendLine();
         sb.AppendLine(Img("about.svg", string.Join(" ", cfg.About.Select(a => a[lang]))));
         sb.AppendLine();
