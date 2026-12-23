@@ -16,5 +16,5 @@
 <text x="222" y="188" font-family="jlspartan, 'League Spartan', 'Arial Black', sans-serif" font-weight="700" font-size="34" fill="#EFD7B8" >49</text>
 <text x="222" y="210" font-family="jlmulish, Mulish, 'Segoe UI', Arial, sans-serif" font-weight="400" font-size="13" fill="#F8EDE1" opacity="0.8">repositórios</text>
 <path d="M32,222 Q205.03,220.71 380,222" stroke="#5A413B" stroke-width="1.4" fill="none" stroke-linecap="round"/>
-<text x="32" y="244" font-family="jlcaveat, Caveat, 'Segoe Print', cursive" font-weight="600" font-size="19" fill="#F2B79E" >1 dia seguido  ·  recorde: 11</text>
+<text x="32" y="244" font-family="jlcaveat, Caveat, 'Segoe Print', cursive" font-weight="600" font-size="19" fill="#F2B79E" >maior sequência: 11 dias</text>
 </svg>
